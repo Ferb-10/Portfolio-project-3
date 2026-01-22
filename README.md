@@ -41,7 +41,7 @@ The goal of this project is to practice structuring a multi-page website with HT
 ## 学んだこと
 - ポートフォリオサイトの基本構造
 - 複数のHTMLファイルをリンクする方法
-- ナビゲーション用の<a>タグの使い方
-- 見出しや<hr>を使ったコンテンツ整理
+- ナビゲーション用のaタグの使い方
+- 見出しやhrを使ったコンテンツ整理
 - 画像を使ったプロジェクト紹介方法
 
